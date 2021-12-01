@@ -9,29 +9,29 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
+https://github.com/BNU-550/asp-razor-currencyconverter-Densai2/tree/master
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+![image](https://user-images.githubusercontent.com/61013618/144153066-c4a9ed11-0886-4431-9e32-708a08a3fdc7.png)
 
 
 ## Task 2 (4 marks)
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+https://github.com/BNU-550/asp-razor-currencyconverter-Densai2/tree/master
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![image](https://user-images.githubusercontent.com/61013618/144153162-9b8236a7-a57a-430b-bba6-eea80c012930.png)
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+A client-side script is a program that is processed within the client browser. These kinds of scripts are small programs which are downloaded, compiled and run by the browser. However, a server-side script is processed on the web server when the user requests information. These kinds of scripts can run before a web page is loaded. They are needed for anything that requires dynamic data, such as storing user login details.
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+The purpose of a database for a web application is to store information for a website such as usernames, emails, phone numbers and more. Additionally a database is able to store information like the products a website sells.
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
