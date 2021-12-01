@@ -47,10 +47,6 @@ https://github.com/BNU-550/asp-mvc-movies-Densai2/tree/master
 ### 3 favourite movies
 ![image](https://user-images.githubusercontent.com/61013618/144155908-b8a64da9-bec8-480a-b351-1f84f2e69b7c.png)
 
-## Task 3 Razor Pages Contoso (10 marks)
-
-Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
-
 ## Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
