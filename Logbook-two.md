@@ -75,20 +75,24 @@ https://github.com/BNU-550/asp-mvc-contoso-Densai2/tree/master
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-
-
 The main benefit of EF compared with direct data access is developer productivity. Very few developers write Assembly code anymore, we let the compiler generate it. As the tools like EF get better we will use them more and stop writing SQL.
 
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+#### Database First
+If you have already a designed database and you don’t want to do extra effort then you can go with this approach. You can modify the database manually and update model from database. So, the entity framework is able to create your model classes based on tables and columns from relational database.
+
+#### Model First
+You need to draw your model first and let workflow to decide to generate your database. If you are going to work with small project then it will be best. You cannot make manual change into database because of you don’t have command on database, but you can made the changes into model classes.
+
+So, using the entity framework designer, you can create your model classes and based on your model classes your database will be generated.
+#### Code First
+It is very popular approach between MVC programmers. It has full control over the code rather than database activity. Using this approach we can do all the database activity from the code. So, we can say manual changes to database have been lost to use this and everything is depended on the code.
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+
 
 ## Question 7 (2 mark): 
 
