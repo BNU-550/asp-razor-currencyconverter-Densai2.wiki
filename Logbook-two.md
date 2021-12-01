@@ -40,8 +40,12 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-mvc-movies-Densai2/tree/master
+
+#### Added a model and scaffolding
+![image](https://user-images.githubusercontent.com/61013618/144156102-50d0cadf-e2bd-435c-92f6-33ba167aca32.png)
+### 3 favourite movies
+![image](https://user-images.githubusercontent.com/61013618/144155908-b8a64da9-bec8-480a-b351-1f84f2e69b7c.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
