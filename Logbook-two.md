@@ -16,8 +16,13 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-razor-movies-Densai2/tree/master
+
+#### Added a model and scaffolding
+![image](https://user-images.githubusercontent.com/61013618/144155330-6ca296d3-6c60-484a-9223-ba8aa49fa72a.png)
+
+### 3 favourite movies
+![image](https://user-images.githubusercontent.com/61013618/144155381-59a5845e-70aa-407a-90b1-03ce317c8c9a.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
