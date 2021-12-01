@@ -51,21 +51,6 @@ https://github.com/BNU-550/asp-mvc-movies-Densai2/tree/master
 
 Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 
-ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
-
-Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database
-
-Use test data where the first five student names are people you know.
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
 ## Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
@@ -82,9 +67,14 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-mvc-contoso-Densai2/tree/master
 
+
+#### Configured and scaffolded model
+![image](https://user-images.githubusercontent.com/61013618/144265070-bada5ecc-54ef-4376-a661-1cab93566af7.png)
+
+#### ASP.NET core web app
+![image](https://user-images.githubusercontent.com/61013618/144265265-79af781f-a590-42f8-8815-daa7fded6ba9.png)
 ## Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
