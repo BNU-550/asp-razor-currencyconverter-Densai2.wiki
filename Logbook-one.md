@@ -11,6 +11,8 @@ is entered.
 
 https://github.com/BNU-550/asp-razor-currencyconverter-Densai2/tree/master
 
+#### Displaying name and email in a message.
+
 ![image](https://user-images.githubusercontent.com/61013618/144153066-c4a9ed11-0886-4431-9e32-708a08a3fdc7.png)
 
 
