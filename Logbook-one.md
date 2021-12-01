@@ -12,9 +12,16 @@ is entered.
 https://github.com/BNU-550/asp-razor-currencyconverter-Densai2/tree/master
 
 #### Displaying name and email in a message.
-
 ![image](https://user-images.githubusercontent.com/61013618/144153066-c4a9ed11-0886-4431-9e32-708a08a3fdc7.png)
 
+#### Full name field needs data
+![image](https://user-images.githubusercontent.com/61013618/144154344-989122d6-a9ea-4e02-a123-cad3969ad150.png)
+
+#### Email needs the correct format
+![image](https://user-images.githubusercontent.com/61013618/144154577-9fb013fa-3100-44ad-b4ac-9ffbadb3792d.png)
+
+#### Amount needs a value
+![image](https://user-images.githubusercontent.com/61013618/144154635-cac7d0a2-b40b-4cdb-9c5d-a00541e3ec61.png)
 
 ## Task 2 (4 marks)
 
