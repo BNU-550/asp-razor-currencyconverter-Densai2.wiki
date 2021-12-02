@@ -29,8 +29,7 @@ Making your own registration system is time consuming, when you're able to use t
     public ActionResult Details(int? id)
 }
 ```
-
-[INSERT ANSWER HERE]
+A question mark means that the value can be nullable.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
@@ -39,4 +38,15 @@ b) Where should your business logic predominantly reside (Models, Views, or Cont
 c) Can you use C# code in your Views? (yes/no – and then explain)
 d) Explain the MVVM design pattern used by Razor Pages
 
-[INSERT ANSWERS HERE]
+a) Models are used for setting attributes, which later can be used for scaffolding other parts of the code. The views are the web pages themselves. And the controllers are the middle man, taking the inputs and deciding what to do with it.
+
+b) The business logic should usually reside in the  
+
+c) You can use c# in your code, this can be used to display different attributes, or different values. This page is able to have a mix of html and c#, allowing for a smooth experience.
+
+d)  The model is that it holds the information, but not behaviors or services that manipulate the information. It is not responsible for formatting text to look pretty on the screen, or fetching a list of items from a remote server. Business logic is typically kept separate from the model, and encapsulated in other classes that act on the model. This is not always true: for example, some models may contain validation.
+
+In MVVM, the view is active. As opposed to a passive view which has no knowledge of the model and is completely manipulated by a controller/presenter, the view in MVVM contains behaviours, events, and data-bindings that ultimately require knowledge of the underlying model and viewmodel. While these events and behaviours might be mapped to properties, method calls, and commands, the view is still responsible for handling it’s own events and does not turn this completely over to the view model.
+
+
+
