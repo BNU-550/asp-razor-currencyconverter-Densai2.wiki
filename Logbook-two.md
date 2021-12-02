@@ -96,4 +96,4 @@ It is very popular approach between MVC programmers. It has full control over th
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+For task one we are using client side code, as there is no interaction between the website and a server. Since it doesn't even have one to interact with.
