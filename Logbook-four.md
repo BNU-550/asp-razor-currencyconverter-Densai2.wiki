@@ -8,21 +8,19 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+Minimising code in webpage can reduce load time sand bandwidth usage on websites. This then improves the speed, quality and overall user experience.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Bootstrap is a open source CSS frame work which helps with responsive mobile-first development. It's based on a flexbox grid which enables the devloper to build many different sized layouts. Bootstrap can provide many different templates and solutions.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
-
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Making your own registration system is time consuming, when you're able to use the Microsoft accounts in ASP.NET core.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
