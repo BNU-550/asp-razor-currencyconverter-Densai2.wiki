@@ -13,7 +13,11 @@ You add scaffolding to your project when you want to quickly add code that inter
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+https://github.com/BNU-550/asp-mvc-contoso-Densai2
+
+#### Show the student with the details.
+![image](https://user-images.githubusercontent.com/61013618/144479551-c35838d4-4f3a-4182-948d-7d8e2dc7b7b4.png)
+
 
 ## Task 3 (4 marks) Overposting
 
@@ -30,12 +34,16 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+https://github.com/BNU-550/asp-mvc-contoso-Densai2
 
-#### Sorting students
+#### Sorting students (descending)
+![image](https://user-images.githubusercontent.com/61013618/144480259-224fbd42-0a03-4e4b-a31b-86e3eb764fa6.png)
 
+#### Sorting students (ascending)
+![image](https://user-images.githubusercontent.com/61013618/144480347-ae82c0f0-fe5f-4c2f-b7a0-9707aeaaf3d1.png)
 #### Searching students
-
+![image](https://user-images.githubusercontent.com/61013618/144480446-28cb2005-0e39-4922-93cd-1febeea01311.png)
 #### Paging the student results
-
+![image](https://user-images.githubusercontent.com/61013618/144480497-21b463fc-e06a-48a7-8206-b1c7c28fd84d.png)
 #### Student statistics page
+![image](https://user-images.githubusercontent.com/61013618/144480573-73bc6aab-fe29-4e88-94ea-27f87be779c6.png)
