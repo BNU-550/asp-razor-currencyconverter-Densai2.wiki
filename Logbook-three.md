@@ -31,3 +31,11 @@ Provide evidence for the following in the form of screenshots:
 -	Student statistics page
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+
+#### Sorting students
+
+#### Searching students
+
+#### Paging the student results
+
+#### Student statistics page
