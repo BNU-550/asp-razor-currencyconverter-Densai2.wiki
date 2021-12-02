@@ -17,7 +17,7 @@ their enrolled course details on the one page/view
 
 ## Task 3 (4 marks) Overposting
 
-Over posting is an attack used on websites which use model-bind to a request. It is used to set values on a server which the developer did not expect to be set. Using the attribute "BindAttribute" which whitelists the properties which should be bund from the incoming request.
+Over posting is an attack used on websites which use model-bind to a request. It is used to set values on a server which the developer did not expect to be set. Using the attribute "BindAttribute" which whitelists the properties which should be bound from the incoming request.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
