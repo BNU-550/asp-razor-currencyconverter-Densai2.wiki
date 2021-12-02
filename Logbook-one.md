@@ -45,4 +45,16 @@ The purpose of a database for a web application is to store information for a we
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[INSERT ANSWER HERE]
+https://stackoverflow.com/questions/11380607/asp-net-webforms-vs-asp-net-websiterazor-vs-asp-net-mvc
+
+Razor is a engine that parses server-side code, like ASP.NET Web Forms only with different and more streamlined syntax. ASP.NET web forms is generally clunky, with razor it is able to figure out the server code. I makes writing html with server code more intuitive.  ASP.NET web pages is a frame work for generally simple applications.
+
+https://www.learnrazorpages.com/
+
+To begin framework and language is easy to learn, well supported and robust. If you are considering making a career as a programmer, you probably want to know that the skills you acquire while learning your new framework will enhance your value to potential employers. In both cases, learning C# as a language and ASP.NET Core as a framework will tick those boxes. If you are a seasoned developer, the Razor Pages framework is likely to add to your skillset with the minimum amount of effort.
+
+https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
+
+The last time that Web Forms was updated was almost a year ago. It still only works with Internet Information Services web server on Windows, and it requires an installation of the full .NET Framework. Developers new to ASP.NET are not learning Web Forms.
+
+For years, the only alternative to Web Forms for existing ASP.NET developers was the MVC (Model-View-Controller) framework. One of the biggest stumbling blocks with MVC is the architecture itself. Page-Controller-based development is pretty easy to understand. Each page has its own controller, which might be the page itself, or in a separate corresponding object such as a “code-behind”.
