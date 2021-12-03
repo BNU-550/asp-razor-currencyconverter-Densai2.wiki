@@ -8,14 +8,41 @@
 5. What is a pull request
 6. What is an Issue
 
+#### What is it?
+Git is a software that keeps tabs on changes for files which programmers to work collaboratively and uploading their code. The main aim for git is to provide speed, data integrity and support for workflows.
+
+#### What is commit, push and pull
+
+**Commit**
+A commit is when you record the recent changes made to a repository. Commits are done locally.
+
+**Push**
+Pushing sends recent commit history from the local repository to GitHub. If there is only one person working on the repository then it's simple compared to multiple people working on a repository. This means it has to be pulled before pushing.
+
+**Pull**
+Pulling is when you grab changes from the GitHub repository and merge them with your local repository. 
 Minimising code in webpage can reduce load time sand bandwidth usage on websites. This then improves the speed, quality and overall user experience.
+
+#### What is clone?
+A clone is when you make a local version from the remote repository. You can make all edits locally rather than directly to source files of a repository. 
+
+#### What is branching?
+Branching is when a repository is create with content on GitHub. GitHub creates the repository with a single branch. The first branch is the default which is displayed when anyone visits your repository. 
+
+#### What is a pull request?
+A pull request lets you communicate changes which has been pushed to a branch in a repository. Once a pull request is made, you can discuss and review changes with collaborators and full-up commits before your changes are merged into the bas branch.
+
+#### What is an issue?
+An issue lets you track work on GitHub, generally when development happens. Making an issue inside another issue or pull, the issue's timeline reflects the reference so that you can keep track of the work. To indicate that the work is in progress, you can link an issue to a pull request.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-Bootstrap is a open source CSS frame work which helps with responsive mobile-first development. It's based on a flexbox grid which enables the devloper to build many different sized layouts. Bootstrap can provide many different templates and solutions.
+Minimising code in webpage can reduce load time sand bandwidth usage on websites. This then improves the speed, quality and overall user experience.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+
+Bootstrap is a open source CSS frame work which helps with responsive mobile-first development. It's based on a flexbox grid which enables the devloper to build many different sized layouts. Bootstrap can provide many different templates and solutions.
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
