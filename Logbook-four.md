@@ -13,13 +13,13 @@ Git is a software that keeps tabs on changes for files which programmers to work
 
 #### What is commit, push and pull
 
-**Commit- **
+**Commit-** 
 A commit is when you record the recent changes made to a repository. Commits are done locally.
 
-**Push- **
+**Push-** 
 Pushing sends recent commit history from the local repository to GitHub. If there is only one person working on the repository then it's simple compared to multiple people working on a repository. This means it has to be pulled before pushing.
 
-**Pull- **
+**Pull-** 
 Pulling is when you grab changes from the GitHub repository and merge them with your local repository. 
 Minimising code in webpage can reduce load time sand bandwidth usage on websites. This then improves the speed, quality and overall user experience.
 
